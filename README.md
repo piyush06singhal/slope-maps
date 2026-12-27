@@ -32,6 +32,19 @@ npm run build
 npm start
 ```
 
+## Deploy to Vercel
+
+The app uses Next.js and does not need a custom Vercel configuration or environment
+variables.
+
+1. Sign in to Vercel and choose **Add New → Project**.
+2. Import `piyush06singhal/slope-maps` from GitHub.
+3. Keep the detected Next.js framework and default build and output settings.
+4. Deploy the project.
+
+Vercel builds the app with `npm run build`. After deployment, the page and
+`POST /api/routes` endpoint are available from the same deployment URL.
+
 ## API
 
 `POST /api/routes`
